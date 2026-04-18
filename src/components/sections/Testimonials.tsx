@@ -18,7 +18,7 @@ export default function Testimonials() {
   return (
     <section className="section-space">
       <div className="container-main">
-        <h2 className="heading-lg">What Clients Say About NexRank</h2>
+        <h2 className="heading-lg">What Clients Say About Supreme Tech Systems</h2>
         <article className="card mt-8 rounded-[var(--radius-xl)] p-8 md:p-10">
           <p className="text-xl leading-relaxed text-[var(--color-navy)]">“{item.quote}”</p>
           <div className="mt-6 flex items-center gap-3">

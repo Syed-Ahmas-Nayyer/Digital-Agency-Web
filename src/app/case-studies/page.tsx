@@ -3,7 +3,7 @@ import { caseStudies } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Case Studies",
-  description: "Explore measurable client growth stories by NexRank.",
+  description: "Explore measurable client growth stories by Supreme Tech Systems.",
 };
 
 export default function CaseStudiesPage() {

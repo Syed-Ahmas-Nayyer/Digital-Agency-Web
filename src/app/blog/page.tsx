@@ -3,14 +3,14 @@ import { blogPosts } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Blog",
-  description: "Growth marketing guides and playbooks from NexRank.",
+  description: "Growth marketing guides and playbooks from Supreme Tech Systems.",
 };
 
 export default function BlogPage() {
   return (
     <section className="section-space">
       <div className="container-main">
-        <h1 className="heading-xl">NexRank Blog</h1>
+        <h1 className="heading-xl">Supreme Tech Systems Blog</h1>
         <p className="mt-4 max-w-2xl text-slate-600">
           Actionable insights on SEO, paid media, growth strategy, and conversion optimization.
         </p>

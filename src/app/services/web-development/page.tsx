@@ -9,9 +9,11 @@ export const metadata: Metadata = {
 export default function WebDevelopmentPage() {
   return (
     <ServicePageTemplate
+      serviceSlug="web-development"
       title="Web Development"
       description="Design and build high-performance websites that convert visitors into qualified leads."
       bullets={["Next.js websites", "Landing pages", "CRO architecture", "Technical SEO setup"]}
+      imageUrl="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1600&auto=format&fit=crop"
       process={[
         "User journey and conversion audit",
         "Wireframing, messaging hierarchy, and UX planning",

@@ -9,9 +9,11 @@ export const metadata: Metadata = {
 export default function SocialMediaPage() {
   return (
     <ServicePageTemplate
+      serviceSlug="social-media"
       title="Social Media Marketing"
       description="Build community, brand authority, and demand with modern social content and campaign strategy."
       bullets={["Content strategy", "Creative direction", "Community growth", "Performance reporting"]}
+      imageUrl="https://images.unsplash.com/photo-1611262588024-d12430b98920?q=80&w=1600&auto=format&fit=crop"
       process={[
         "Brand voice and platform opportunity mapping",
         "Content pillars, posting cadence, and creative planning",

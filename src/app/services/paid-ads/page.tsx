@@ -9,9 +9,11 @@ export const metadata: Metadata = {
 export default function PaidAdsPage() {
   return (
     <ServicePageTemplate
+      serviceSlug="paid-ads"
       title="Paid Ads Management"
       description="Scale acquisition with full-funnel ad strategy, high-converting creatives, and weekly optimization."
       bullets={["Google Ads", "Meta Ads", "LinkedIn Ads", "Landing page CRO"]}
+      imageUrl="https://images.unsplash.com/photo-1557838923-2985c318be48?q=80&w=1600&auto=format&fit=crop"
       process={[
         "Account audit and waste reduction analysis",
         "Campaign architecture and offer-message alignment",

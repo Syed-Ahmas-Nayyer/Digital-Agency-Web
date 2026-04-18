@@ -12,7 +12,7 @@ import ProcessTimeline from "@/components/sections/ProcessTimeline";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency",
-  description: "Premium digital marketing agency website by NexRank.",
+  description: "Premium digital marketing agency website by Supreme Tech Systems.",
 };
 
 export default function Home() {

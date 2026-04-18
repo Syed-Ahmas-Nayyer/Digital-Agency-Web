@@ -11,7 +11,7 @@ export default function WhyChooseUs() {
   return (
     <section className="section-space bg-[var(--color-cream)]">
       <div className="container-main">
-        <h2 className="heading-lg">Why Brands Choose NexRank</h2>
+        <h2 className="heading-lg">Why Brands Choose Supreme Tech Systems</h2>
         <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {points.map((point) => (
             <div key={point.title} className="card p-6">

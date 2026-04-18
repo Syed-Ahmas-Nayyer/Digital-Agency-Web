@@ -5,26 +5,26 @@ import WhatsAppFloat from "@/components/layout/WhatsAppFloat";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://nexrankagency.com"),
+  metadataBase: new URL("https://supremetechsystems.com"),
   title: {
-    default: "NexRank | Premium Digital Marketing Agency",
-    template: "%s | NexRank",
+    default: "Supreme Tech Systems | Digital Growth Agency",
+    template: "%s | Supreme Tech Systems",
   },
   description:
-    "NexRank is a full-service digital growth agency helping brands scale with SEO, paid media, social, and high-performance websites.",
+    "Supreme Tech Systems is a full-service digital partner helping brands grow with SEO, paid media, development, and AI solutions.",
   openGraph: {
-    title: "NexRank | Premium Digital Marketing Agency",
-    description: "Data-led digital growth services for ambitious brands.",
-    url: "https://nexrankagency.com",
-    siteName: "NexRank",
+    title: "Supreme Tech Systems | Digital Growth Agency",
+    description: "Data-led marketing, development, and AI services for ambitious brands.",
+    url: "https://supremetechsystems.com",
+    siteName: "Supreme Tech Systems",
     locale: "en_US",
     type: "website",
-    images: [{ url: "/og-default.svg", width: 1200, height: 630, alt: "NexRank Digital Agency" }],
+    images: [{ url: "/og-default.svg", width: 1200, height: 630, alt: "Supreme Tech Systems" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "NexRank | Premium Digital Marketing Agency",
-    description: "Data-led digital growth services for ambitious brands.",
+    title: "Supreme Tech Systems | Digital Growth Agency",
+    description: "Data-led marketing, development, and AI services for ambitious brands.",
     images: ["/og-default.svg"],
   },
 };
@@ -37,15 +37,21 @@ export default function RootLayout({
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "NexRank",
-    url: "https://nexrankagency.com",
-    logo: "https://nexrankagency.com/logo.png",
-    sameAs: ["https://www.linkedin.com", "https://www.instagram.com"],
+    name: "Supreme Tech Systems",
+    url: "https://supremetechsystems.com",
+    logo: "https://supremetechsystems.com/logo.png",
+    sameAs: [
+      "https://www.linkedin.com",
+      "https://www.instagram.com",
+      "https://www.facebook.com",
+      "https://www.twitter.com",
+      "https://www.pinterest.com",
+    ],
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+923000000000",
       contactType: "sales",
-      email: "hello@nexrankagency.com",
+      email: "info@supremetechsystems.com",
     },
   };
 
